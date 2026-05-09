@@ -1,6 +1,3 @@
-# Kiro IDE folder (internal specs - not for upload)
-.kiro/
-
 # Maven
 target/
 *.class
